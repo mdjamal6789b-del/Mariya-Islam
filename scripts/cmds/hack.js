@@ -47,7 +47,7 @@ module.exports = {
       });
     } catch (err) {
       console.error(err);
-      message.reply("❌ Something went wrong!");
+      message.reply("❌ কিছু ভুল হয়েছে!");
     } finally {
       setTimeout(() => {
         try { fs.unlinkSync(outPath); } catch (_) {}
